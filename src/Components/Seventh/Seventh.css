@@ -1,0 +1,201 @@
+.seventh {
+    margin-top: 50px;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+.seventh-stitle {
+    text-transform: capitalize;
+}
+
+.seventh-title {
+    text-transform: capitalize;
+    margin-bottom: 50px;
+    font-size: 33px;
+}
+
+.seventh-cont-card {
+    display: flex;
+}
+
+.sev-card {
+    width: 50%;
+}
+
+.sev-card-img {
+    width: 90%;
+    margin-bottom: 30px;
+}
+
+.sev-card h6 {
+    text-align: justify;
+    margin-left: 5%;
+    text-transform: capitalize;
+}
+
+.sev-card p {
+    width: 90%;
+    font-size: 11px;
+    text-align: justify;
+    margin-left: 5%;
+    color: rgb(189, 189, 189);
+    margin-bottom: 70px;
+}
+
+.seventh-button {
+    background-color: white;
+    border: 1px solid rgb(217, 219, 219);
+    border-radius: 20px;
+    padding: 5px 10px;
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 70px;
+}
+
+
+@media (max-width: 767px) {
+    .seventh-title {
+        text-transform: capitalize;
+        margin-bottom: 21px;
+        font-size: 27px;
+    }
+    .sev-card-img {
+        width: 90%;
+        margin-bottom: 14px;
+    }
+    .sev-card p {
+        width: 90%;
+        font-size: 10px;
+        text-align: justify;
+        margin-left: 5%;
+        color: rgb(189, 189, 189);
+        margin-bottom: 26px;
+    }
+    .seventh-button {
+        background-color: white;
+        border: 1px solid rgb(217, 219, 219);
+        border-radius: 20px;
+        padding: 5px 10px;
+        text-transform: capitalize;
+        font-weight: 600;
+        font-size: 13px;
+        margin-bottom: 30px;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .seventh-title {
+        text-transform: capitalize;
+        margin-bottom: 34px;
+        font-size: 33px;
+    }
+    .seventh-title {
+        text-transform: capitalize;
+        margin-bottom: 50px;
+        font-size: 33px;
+    }
+    
+    .seventh-cont-card {
+        display: flex;
+    }
+    
+    .sev-card {
+        width: 50%;
+    }
+    
+    .sev-card-img {
+        width: 90%;
+        margin-bottom: 30px;
+    }
+    
+    .sev-card h6 {
+        text-align: justify;
+        margin-left: 5%;
+        text-transform: capitalize;
+    }
+    
+    .sev-card p {
+        width: 90%;
+        font-size: 11px;
+        text-align: justify;
+        margin-left: 5%;
+        color: rgb(189, 189, 189);
+        margin-bottom: 70px;
+    }
+    
+    .seventh-button {
+        background-color: white;
+        border: 1px solid rgb(217, 219, 219);
+        border-radius: 20px;
+        padding: 5px 10px;
+        text-transform: capitalize;
+        font-weight: 600;
+        font-size: 13px;
+        margin-bottom: 70px;
+    }
+}
+
+
+@media (min-width: 992px) {
+    .seventh {
+        margin-top: 50px;
+        font-family: 'Poppins', sans-serif;
+    }
+    
+    .seventh-stitle {
+        text-transform: capitalize;
+        
+    }
+    
+    .seventh-title {
+        text-transform: capitalize;
+        margin-bottom: 50px;
+        font-size: calc(1.375rem + 1.5vw);
+    }
+    
+    .seventh-cont-card {
+        display: flex;
+    }
+    
+    .sev-card {
+        width: 50%;
+    }
+    
+    .sev-card-img {
+        width: 90%;
+        margin-bottom: 30px;
+    }
+    
+    .sev-card h6 {
+        text-align: justify;
+        margin-left: 5%;
+        text-transform: capitalize;
+    }
+    
+    .sev-card p {
+        width: 90%;
+        font-size: 11px;
+        text-align: justify;
+        margin-left: 5%;
+        color: rgb(189, 189, 189);
+        margin-bottom: 70px;
+    }
+    
+    .seventh-button {
+        background-color: white;
+        border: 1px solid rgb(217, 219, 219);
+        border-radius: 20px;
+        padding: 5px 10px;
+        text-transform: capitalize;
+        font-weight: 600;
+        font-size: 13px;
+        margin-bottom: 70px;
+    }
+}
+
+
+/* @media (min-width: 1200px) {
+
+} */

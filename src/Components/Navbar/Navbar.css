@@ -1,0 +1,42 @@
+.navbar {
+    font-family: 'Poppins', sans-serif;
+}
+
+.nav-logo {
+    margin-right: 20px;
+    margin-bottom: 40px;
+}
+
+.navbar-brand {
+    text-transform: capitalize;
+    text-align: left;
+    font-weight: 500;
+}
+
+.navbar-brand p {
+    display: inline-block;
+}
+
+.navbar-brand span {
+    display: block;
+}
+
+.nav-item {
+    text-transform: capitalize;
+    margin-right: 25px;
+}
+
+.btn {
+    padding: 7px 30px !important;
+    border-radius: 24px !important;
+    margin-right: 5px;
+}
+
+.btn-light {
+    border: 1px groove #eee !important ;
+}
+
+/* font-family: 'Bebas Neue', sans-serif;
+font-family: 'Montserrat', sans-serif;
+font-family: 'Poppins', sans-serif;
+font-family: 'Rubik', sans-serif; */
